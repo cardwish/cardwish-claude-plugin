@@ -7,7 +7,7 @@ eBay, Catawiki, MySlabs, Goldin, Fanatics and Alt.
 ## Install
 
 ```
-/plugin marketplace add tiberiu-sevio/cardwish-claude-plugin
+/plugin marketplace add cardwish/cardwish-claude-plugin
 /plugin install cardwish@cardwish
 ```
 

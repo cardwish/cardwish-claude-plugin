@@ -7,7 +7,7 @@
     "url": "https://cardwish.com"
   },
   "homepage": "https://cardwish.com/connect/",
-  "repository": "https://github.com/tiberiu-sevio/cardwish-claude-plugin",
+  "repository": "https://github.com/cardwish/cardwish-claude-plugin",
   "license": "MIT",
   "keywords": ["trading cards", "pokemon", "psa", "graded cards", "prices", "market data", "alerts", "mcp"]
 }
