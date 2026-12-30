@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Graded trading-card market data for Claude: live prices, sold history and price alerts across six marketplaces.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "cardwish",
       "source": "./plugins/cardwish",
       "description": "Search graded cards (Pokémon, Magic, Yu-Gi-Oh!, One Piece and more), read live listings, sold-price history and market stats, and set price alerts, straight from Claude.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Cardwish",
         "url": "https://cardwish.com"

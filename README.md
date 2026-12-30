@@ -18,7 +18,7 @@ Cardwish account (OAuth: sign in, click approve, done). A free account at
 Prefer an API key instead? Skip the plugin and add the server directly:
 
 ```
-claude mcp add --transport http cardwish https://mcp.cardwish.com/ --header "Authorization: Bearer YOUR_KEY"
+claude mcp add --transport http cardwish https://mcp.cardwish.com/mcp --header "Authorization: Bearer YOUR_KEY"
 ```
 
 Keys live in your [developer portal](https://my.cardwish.com/keys/).
@@ -46,4 +46,4 @@ setups are covered at [cardwish.com/connect](https://cardwish.com/connect/).
 ## Docs
 
 - API reference: https://api.cardwish.com/docs
-- MCP server: `https://mcp.cardwish.com/` (stateless Streamable HTTP, OAuth 2.1 or `Authorization: Bearer cw_live_…`)
+- MCP server: `https://mcp.cardwish.com/mcp` (stateless Streamable HTTP, OAuth 2.1 or `Authorization: Bearer cw_live_…`)

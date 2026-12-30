@@ -1,6 +1,6 @@
 {
   "cardwish": {
     "type": "http",
-    "url": "https://mcp.cardwish.com/"
+    "url": "https://mcp.cardwish.com/mcp"
   }
 }
