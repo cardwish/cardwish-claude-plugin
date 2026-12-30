@@ -38,7 +38,7 @@ thin views over that data. Prices are real marketplace data, never estimates.
   any new match. Optional filters: grading_company, grade, marketplace.
   Suggest a cooldown if the card trades often.
 - Quota errors (429) mean the account's monthly request allowance is used
-  up, point the user at https://my.cardwish.cc/usage/ rather than retrying.
+  up, point the user at https://my.cardwish.com/usage/ rather than retrying.
 
 ## Good phrasings to offer users
 
