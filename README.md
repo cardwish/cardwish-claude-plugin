@@ -12,7 +12,7 @@ eBay, Catawiki, MySlabs, Goldin, Fanatics and Alt.
 ```
 
 On the first tool call Claude Code walks you through connecting your
-Cardwish account (OAuth — sign in, click approve, done). A free account at
+Cardwish account (OAuth: sign in, click approve, done). A free account at
 [cardwish.cc](https://cardwish.cc) includes 10,000 requests a month.
 
 Prefer an API key instead? Skip the plugin and add the server directly:
@@ -30,13 +30,13 @@ Keys live in your [developer portal](https://my.cardwish.cc/keys/).
 | `search_cards` | Typo-tolerant catalog search (names, sets, card numbers) |
 | `get_card` | Catalog detail + market summary for one card |
 | `get_market_stats` | Per grade × marketplace × currency: count, min/median/max, lowest ask |
-| `get_price_history` | Sold prices — daily buckets or raw sales |
+| `get_price_history` | Sold prices, daily buckets or raw sales |
 | `list_listings` | Live + sold marketplace listings with links |
 | `create_alert` / `list_alerts` / `test_alert` / `delete_alert` | Price and new-listing alerts (email, webhook, Telegram/Discord/Slack) |
 | `get_usage` | Your plan, quota and month-to-date usage |
 
-The bundled skill teaches Claude the house rules — resolve the card id
-first, never mix currencies, caveat small samples — so answers stay honest.
+The bundled skill teaches Claude the house rules (resolve the card id
+first, never mix currencies, caveat small samples) so answers stay honest.
 
 ## Other clients
 
